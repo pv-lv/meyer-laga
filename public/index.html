@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meyer LAGA – Landschafts- und Gartenbau in Sevelen</title>
+  <meta name="description" content="Meyer Landschafts- und Gartenbau, Fabian Meyer, Sevelen: Gartenpflege, Umänderung bestehender Anlagen und komplette Neugestaltung.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=PT+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container header-inner">
+      <a href="#" class="logo">Meyer LAGA</a>
+      <button class="nav-toggle" aria-label="Menü öffnen">☰</button>
+      <nav class="nav">
+        <ul>
+          <li><a href="#about">Über uns</a></li>
+          <li><a href="#work">Arbeiten</a></li>
+          <li><a href="#booking">Buchung</a></li>
+          <li><a href="#calculator">Schnellofferte</a></li>
+          <li><a href="#contact">Kontakt</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-inner">
+      <h1>Gärten, die halten.<br>Natürlich. Aber tough.</h1>
+      <p class="hero-sub">Meyer Landschafts- und Gartenbau plant, baut und pflegt Gärten in Sevelen und Umgebung.</p>
+      <a href="#calculator" class="btn btn-primary">Schnellofferte anfragen</a>
+      <a href="#work" class="btn btn-outline">Unsere Arbeiten sehen</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>Über uns</h2>
+      <p>Mein Name ist Fabian Meyer. Ich bin Garten- und Landschaftsbauer mit abgeschlossener Ausbildung seit 2017. Mit der Gründung von Meyer Landschafts- und Gartenbau geht für mich ein Traum in Erfüllung: Ich biete jedem Kunden eine massgeschneiderte Lösung – ob Pflege, Umgestaltung oder komplette Neuanlage.</p>
+      <div class="about-grid">
+        <div class="about-card">
+          <h3>Gartenpflege</h3>
+          <p>Ihnen fehlt die Zeit, das Equipment oder die Kraft für die Gartenarbeit? Ich halte Ihren Garten gerne in Schuss – regelmässig und zuverlässig.</p>
+        </div>
+        <div class="about-card">
+          <h3>Umänderung bestehender Anlagen</h3>
+          <p>Ist der Sitzplatz zu klein geworden? Die Treppe nicht mehr das, was sie war? Zusammen finden wir eine Lösung, die wieder passt.</p>
+        </div>
+        <div class="about-card">
+          <h3>Komplette Neugestaltung</h3>
+          <p>Manchmal braucht es etwas Neues – bei einem Neubau, einer Renovation oder einfach, weil Sie sich eine Veränderung wünschen. Mit dem Blick dafür, der Natur etwas zurückzugeben.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="work">
+    <div class="container">
+      <h2>Unsere Arbeiten</h2>
+      <p class="section-sub">Einblicke in unsere Arbeit. Mehr Bilder finden Sie auf Instagram.</p>
+      <div class="work-grid">
+        <div class="work-item">
+          <img class="work-img" src="images/neugestaltung.jpg" alt="Neu gestalteter Aussenplatz mit Pflästerung und Zypressen">
+          <div class="work-info">
+            <h3>Neugestaltung</h3>
+            <p>Neuer Aussenplatz mit Pflästerung und Zypressen – von der Planung bis zur fertigen Anlage.</p>
+          </div>
+        </div>
+        <div class="work-item">
+          <img class="work-img" src="images/umanderung.jpg" alt="Terrasse mit neuen Platten, Treppen und Trockenmauer">
+          <div class="work-info">
+            <h3>Umänderung</h3>
+            <p>Terrasse mit neuen Platten, Treppen und Trockenmauer – der bestehende Sitzplatz neu gestaltet.</p>
+          </div>
+        </div>
+        <div class="work-item">
+          <img class="work-img" src="images/gartenpflege.jpg" alt="Gepflegter Garten mit Blumenbeeten, Kübeln und Rasen">
+          <div class="work-info">
+            <h3>Gartenpflege</h3>
+            <p>Blumenbeete, Kübel und Rasen – regelmässig gepflegt, damit der Garten das ganze Jahr in Form bleibt.</p>
+          </div>
+        </div>
+      </div>
+      <p class="work-more"><a href="https://www.instagram.com/meyer_laga/" target="_blank" rel="noopener">Mehr auf Instagram @meyer_laga →</a></p>
+    </div>
+  </section>
+
+  <section id="booking" class="booking">
+    <div class="container">
+      <h2>Besichtigung buchen</h2>
+      <p class="section-sub">Kommen Sie vorbei oder lassen Sie sich bei Ihnen zu Hause beraten. Ich freue mich auf Ihre Anfrage – ob gross oder klein.</p>
+      <div class="booking-inner">
+        <div class="booking-form">
+          <form id="bookingForm">
+            <div class="form-group">
+              <label for="bookName">Name</label>
+              <input id="bookName" type="text" required placeholder="Max Mustermann">
+            </div>
+            <div class="form-group">
+              <label for="bookEmail">E-Mail</label>
+              <input id="bookEmail" type="email" required placeholder="max@example.ch">
+            </div>
+            <div class="form-group">
+              <label for="bookPhone">Telefon</label>
+              <input id="bookPhone" type="tel" placeholder="+41 79 123 45 67">
+            </div>
+            <div class="form-group">
+              <label for="bookDate">Wunschtermin</label>
+              <input id="bookDate" type="date" required>
+            </div>
+            <div class="form-group">
+              <label for="bookMessage">Nachricht</label>
+              <textarea id="bookMessage" rows="4" placeholder="Was planen Sie?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Anfrage senden</button>
+            <p class="form-note">Beim Absenden öffnet sich Ihr E-Mail-Programm mit der vorbereiteten Anfrage.</p>
+          </form>
+        </div>
+        <div class="booking-info">
+          <h3>Adresse</h3>
+          <p>Meyer Landschafts- und Gartenbau<br>Fabian Meyer<br>Büeli 105<br>9475 Sevelen</p>
+          <h3>Telefon</h3>
+          <p><a href="tel:+41798663399">+41 79 866 33 99</a></p>
+          <h3>E-Mail</h3>
+          <p><a href="mailto:fabian@meyer-laga.ch">fabian@meyer-laga.ch</a></p>
+          <h3>Instagram</h3>
+          <p><a href="https://www.instagram.com/meyer_laga/" target="_blank" rel="noopener">@meyer_laga</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="calculator" class="calculator">
+    <div class="container">
+      <h2>Schnellofferte</h2>
+      <p class="section-sub">Schnelle Einschätzung für Ihr Gartenprojekt. Alle Masse in cm oder m, Richtwert in CHF.</p>
+      <div class="calc-grid">
+        <div class="calc-form">
+          <form id="calcForm">
+            <div class="form-group">
+              <label for="projectType">Projektart</label>
+              <select id="projectType">
+                <option value="neuanlage">Neuanlage Garten</option>
+                <option value="terrasse">Terrasse</option>
+                <option value="beet">Beete bepflanzen</option>
+                <option value="rasen">Rasen verlegen</option>
+                <option value="pflege">Gartenpflege (Jahresunterhalt)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="area">Fläche (in m²)</label>
+              <input type="number" id="area" min="1" step="0.1" placeholder="z. B. 50" required>
+            </div>
+            <div class="form-group">
+              <label for="access">Zugänglichkeit</label>
+              <select id="access">
+                <option value="einfach">Einfach zugänglich (zufahrbar)</option>
+                <option value="mittel">Mittel (wenige Meter tragen)</option>
+                <option value="schwer">Schwer (langer Trageweg, Treppen)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="material">Materialwunsch</label>
+              <select id="material">
+                <option value="standard">Standard</option>
+                <option value="hochwertig">Hochwertig</option>
+                <option value="premium">Premium</option>
+              </select>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Kosten schätzen</button>
+          </form>
+        </div>
+        <div class="calc-result" aria-live="polite">
+          <h3>Geschätzter Preis</h3>
+          <div class="price-big" id="priceDisplay">— CHF</div>
+          <p class="price-note">Richtwert, unverbindlich. Das genaue Angebot erhalten Sie nach einer Besichtigung.</p>
+          <div class="calc-breakdown" id="calcBreakdown"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="contact" class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#" class="logo">Meyer LAGA</a>
+        <p>Gärten, die halten. Natürlich. Aber tough.</p>
+      </div>
+      <div class="footer-contact">
+        <p>📞 <a href="tel:+41798663399">+41 79 866 33 99</a></p>
+        <p>✉️ <a href="mailto:fabian@meyer-laga.ch">fabian@meyer-laga.ch</a></p>
+        <p>📍 Büeli 105, 9475 Sevelen</p>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/meyer_laga/" target="_blank" rel="noopener">Instagram @meyer_laga</a>
+      </div>
+      <p class="footer-copy">&copy; 2026 Meyer Landschafts- und Gartenbau. Alle Rechte vorbehalten. · <a href="impressum.html">Impressum</a></p>
+    </div>
+  </footer>
+
+  <script src="preise.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
